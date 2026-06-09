@@ -28,12 +28,6 @@ The algorithm that simply waits and hopes the array is sorted by a miracle (or c
 ### 🐚 ShellSort
 An optimized variation of insertion sort that allows the exchange of far-apart elements.
 
-### 🌌 StarScript (Special Application)
-A Procedural Constellation Typography Visualizer. Unlike the headless rendering projects, StarScript is an interactive, real-time Swing application that visualizes text as a living constellation.
-*   **Visuals:** Volumetric nebulas, dynamic parallax starfields, and glowing comet particle splines.
-*   **Audio:** Real-time additive synthesis (`PadSynth`, `BellSynth`, `PianoSynth`) via Java `SourceDataLine`.
-*   **Usage:** Run via `java -cp bin main.StarScript` directly.
-
 ---
 
 ## 🛠️ Architecture
