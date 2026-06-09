@@ -79,3 +79,5 @@ Each sorting visualizer is designed to be self-contained in a single master `.ja
 
 ---
 *Rendered with pure Java2D & FFmpeg.*
+
+Note: Some project are not available because is important to me sorry 
